@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>insta_page</title>
+  <style>
+    .main{
+      border: 10px solid black;
+      width:400px;
+      height: 700px;
+      margin-left: 100px;
+       border-radius: 20px;
+       position: fixed;
+       background-color: white;
+       margin-left: 600px;
+    }
+    .head{
+      
+      width: 400;
+      height: 80px;
+      border-radius: 10px;
+      position: relative;
+    }
+    svg{
+      padding: 15px;
+      margin-top: 10px;
+    }
+    h3{
+      display: inline-block;
+      font-size: 26px;
+      position: absolute;
+      margin-left: 10px;
+      margin-top: 23px;
+    }
+    .inhead{
+      position: absolute;
+      display: inline-block;
+      margin-left: 150px;
+    }
+    .inhead-1{
+      position: absolute;
+      display: inline-block;
+      margin-left: 230px;
+    
+    }
+    .inhead-2{
+      position: absolute;
+      display: inline-block;
+      margin-left: 280px;
+
+    }
+    input{
+      width: 395px;
+      height: 40px;
+      border-radius: 30px;
+    }
+    .circle{
+      display: flex;
+      gap: 15px;
+      overflow: auto;
+      padding: 10px;
+      scroll-behavior: smooth;
+      
+      
+    }
+  
+    
+    .circle::-webkit-scrollbar{
+      display: none;
+      
+    }
+    .story{
+      flex: 0 0 auto;
+      text-align: center;
+    }
+    .circle-1{
+      display: flex;
+      overflow: scroll;
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      overflow: hidden;
+     
+    }
+    
+    
+    .circle-1 img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .name{
+      font-size: 14px;
+      margin-top: 10px;
+    }    
+    .song{
+      border: 2px solid rgb(167, 159, 159);
+      border-radius: 20px;
+      width: 80px;
+      height: 50px;
+      margin-top: 10px;
+      overflow: scroll;
+      scrollbar-width: none;
+    }
+    .wallpepar{
+      overflow: scroll;
+      height: 600px;
+      scrollbar-width: none;
+
+    }
+    .chat{
+      display: inline-block;
+     
+      width: 400px;
+      height: 40px;
+      position: relative;
+      display: flex;
+      justify-content: end;
+      
+    
+    }
+    .msg{
+      display: flex;
+      justify-content: end;
+      padding: 10px;
+      font-size: 22px;
+      color: blue;
+    }
+    .msg1{
+      display: inline-block;
+      margin-right:180px ;
+      font-size: 22px;
+      padding: 10px;
+      
+      
+    }
+    .numbers{
+      display: inline-block;
+      
+      width: 400px;
+      height: 90px;
+      margin-top: 0px;
+      position: relative;
+      
+     
+     
+    }
+    .circle-2{
+      height: 80px;
+      width: 80px;
+      border-radius: 50%;
+      overflow: hidden;
+      margin-left: 5px;
+      
+      margin-top: 10px;
+    }
+    .circle-2 img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      
+    }
+    .chatname{
+      margin-left: 120px;
+      font-size: 20px;
+      position: absolute;
+      margin-top: 0px;
+    }
+    .cameraicon{
+      margin-left: 350px;
+      position: absolute;
+      margin-top: 0px;
+      margin-bottom: 100px;
+     
+      
+    }
+    span{
+      font-size: 20px;
+      font-weight: lighter;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    pre{
+      font-size: 21px;
+      margin-left: 0px;
+    }
+    
+      
+      
+      
+     
+      
+      
+
+      
+
+
+    
+    
+      
+    
+    
+
+  </style>
+</head>
+<body>
+  <div class="main">
+    <div class="head">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-arrow-left" viewBox="0 0 16 16">
+      <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8"/>
+      </svg>
+      <h3>mr_tharu_03 </h3>
+      <div class="inhead">
+          <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-chevron-down" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+         </svg>
+      </div>
+      <div class="inhead-1">
+          <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-openai" viewBox="0 0 16 16">
+         <path d="M14.949 6.547a3.94 3.94 0 0 0-.348-3.273 4.11 4.11 0 0 0-4.4-1.934A4.1 4.1 0 0 0 8.423.2 4.15 4.15 0 0 0 6.305.086a4.1 4.1 0 0 0-1.891.948 4.04 4.04 0 0 0-1.158 1.753 4.1 4.1 0 0 0-1.563.679A4 4 0 0 0 .554 4.72a3.99 3.99 0 0 0 .502 4.731 3.94 3.94 0 0 0 .346 3.274 4.11 4.11 0 0 0 4.402 1.933c.382.425.852.764 1.377.995.526.231 1.095.35 1.67.346 1.78.002 3.358-1.132 3.901-2.804a4.1 4.1 0 0 0 1.563-.68 4 4 0 0 0 1.14-1.253 3.99 3.99 0 0 0-.506-4.716m-6.097 8.406a3.05 3.05 0 0 1-1.945-.694l.096-.054 3.23-1.838a.53.53 0 0 0 .265-.455v-4.49l1.366.778q.02.011.025.035v3.722c-.003 1.653-1.361 2.992-3.037 2.996m-6.53-2.75a2.95 2.95 0 0 1-.36-2.01l.095.057L5.29 12.09a.53.53 0 0 0 .527 0l3.949-2.246v1.555a.05.05 0 0 1-.022.041L6.473 13.3c-1.454.826-3.311.335-4.15-1.098m-.85-6.94A3.02 3.02 0 0 1 3.07 3.949v3.785a.51.51 0 0 0 .262.451l3.93 2.237-1.366.779a.05.05 0 0 1-.048 0L2.585 9.342a2.98 2.98 0 0 1-1.113-4.094zm11.216 2.571L8.747 5.576l1.362-.776a.05.05 0 0 1 .048 0l3.265 1.86a3 3 0 0 1 1.173 1.207 2.96 2.96 0 0 1-.27 3.2 3.05 3.05 0 0 1-1.36.997V8.279a.52.52 0 0 0-.276-.445m1.36-2.015-.097-.057-3.226-1.855a.53.53 0 0 0-.53 0L6.249 6.153V4.598a.04.04 0 0 1 .019-.04L9.533 2.7a3.07 3.07 0 0 1 3.257.139c.474.325.843.778 1.066 1.303.223.526.289 1.103.191 1.664zM5.503 8.575 4.139 7.8a.05.05 0 0 1-.026-.037V4.049c0-.57.166-1.127.476-1.607s.752-.864 1.275-1.105a3.08 3.08 0 0 1 3.234.41l-.096.054-3.23 1.838a.53.53 0 0 0-.265.455zm.742-1.577 1.758-1 1.762 1v2l-1.755 1-1.762-1z"/>
+         </svg>
+      </div>
+      <div class="inhead-2">
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-pencil-square" viewBox="0 0 16 16">
+        <path d="M15.502 1.94a.5.5 0 0 1 0 .706L14.459 3.69l-2-2L13.502.646a.5.5 0 0 1 .707 0l1.293 1.293zm-1.75 2.456-2-2L4.939 9.21a.5.5 0 0 0-.121.196l-.805 2.414a.25.25 0 0 0 .316.316l2.414-.805a.5.5 0 0 0 .196-.12l6.813-6.814z"/>
+        <path fill-rule="evenodd" d="M1 13.5A1.5 1.5 0 0 0 2.5 15h11a1.5 1.5 0 0 0 1.5-1.5v-6a.5.5 0 0 0-1 0v6a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5v-11a.5.5 0 0 1 .5-.5H9a.5.5 0 0 0 0-1H2.5A1.5 1.5 0 0 0 1 2.5z"/>
+        </svg>
+      </div>      
+    </div>
+    <div class="wallpepar">
+
+    <input type="text" placeholder="Ask Meta AI or Search ">
+    
+    <div class="circle">
+    <div class="story">
+      <div class="song">Chakkanaina Chikkanaina, Chukkalanti Koyila Antukunna Prema, Nippu Aradhu 
+      </div>
+    <div class="circle-1">
+      
+      <img src="https://static.toiimg.com/thumb/121480704/121480704.jpg?height=746&width=420&resizemode=76&imgsize=2086763" alt="">
+        
+      </div>
+      <div class="name">anupama</div>
+      
+    
+    </div>
+    
+    <div class="story">
+      <div class="song">Anuvanuvu Alalegase.................
+Teleyani O Anandhame
+Kanuledhate Nilichenuga
+Manasethike Na Swapname
+      </div>
+    <div class="circle-1">
+      <img src="https://i.pinimg.com/originals/d8/9d/68/d89d68c35a404ba481ed2a42cc1fed95.jpg" alt="">
+      </div>
+      <div class="name">kirthi suresh</div>
+      </div>
+    <div class="story">
+      <div class="song">Hum Tere Bin Ab Reh Nahi Sakte
+Tere Bina Kya Wajood Mera
+Hum Tere Bin Ab Reh Nahi Sakte
+Tere Bina Kya Wajood Mera 
+      </div>
+    <div class="circle-1">
+     <img src="https://i.pinimg.com/736x/83/50/ff/8350fffd21fc97276c75a1ab6fdf4b01.jpg" alt="">
+      </div>
+      <div class="name">Thamana</div>
+    
+    </div>
+    <div class="story">
+      <div class="song">Heeriye heeriye aa
+Heeriye heeriye aa
+      </div>
+    <div class="circle-1">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShAQjzRaiXbIhBQKf4rD2eGaK7WuNn7vfUKg&s" alt="">
+      </div>
+      <div class="name">Rashmika</div>
+    
+    </div>
+    <div class="story">
+      <div class="song"> Chuttamalle chuttesthandi
+Tuntunari choopu
+Oorike undadhu kaasepu
+      </div>
+    <div class="circle-1">
+      <img src="https://w0.peakpx.com/wallpaper/294/826/HD-wallpaper-new-heroine-sreeleela-south-indian-actress.jpg" alt="">
+      
+      </div>
+      <div class="name">Sree leela</div>
+    
+    </div>
+    <div class="story">
+      <div class="song">Nindu Punnami Vela
+Muddhunga Navveti
+Andala Jaabillive O Pilla
+      </div>
+    <div class="circle-1">
+      <img src="https://i.pinimg.com/736x/48/8b/29/488b299fae1ddcb9bc2d0ab3a67de2c5.jpg" alt="">
+      </div>
+      <div class="name">Ketika Sharma Age </div>
+    
+    </div>
+    <div class="story">
+      <div class="song">Veedu moratodu
+Ani vaallu veellu
+Ennenni anna
+Pasi pillavaadu naavaadu
+Veedu mondodu
+      </div>
+    <div class="circle-1">
+      <div class="song">Chakkanaina Chikkanaina, Chukkalanti Koyila Antukunna Prema, Nippu Aradhu 
+      </div>
+      <img src="https://images.news18.com/ibnlive/uploads/2022/07/untitled-design-13-1-1-1-1-1-1-16577847863x2.png" alt="">
+      </div>
+      <div class="name">Krithi Shetty </div>
+    </div>
+    <div class="story">
+      <div class="song">Chakkanaina Chikkanaina, Chukkalanti Koyila Antukunna Prema, Nippu Aradhu 
+      </div>
+    <div class="circle-1">
+      <img src="https://i.pinimg.com/736x/f7/79/f9/f779f9578cd36d12f52cba1c2fb94980.jpg" alt="">
+      </div>
+      <div class="name">Kajal Agarwal </div>
+    
+    </div>
+    <div class="story">
+      <div class="song">Chakkanaina Chikkanaina, Chukkalanti Koyila Antukunna Prema, Nippu Aradhu 
+      </div>
+    <div class="circle-1">
+      <img src="https://i.pinimg.com/736x/53/fb/e8/53fbe8bf3adcb55ae67bb8b57360a592.jpg" alt="">
+      
+      </div>
+      <div class="name">Nayanatara </div>
+    
+    </div>
+    <div class="story">
+      <div class="song">Chakkanaina Chikkanaina, Chukkalanti Koyila Antukunna Prema, Nippu Aradhu 
+      </div>
+    <div class="circle-1">
+      <img src="https://i.pinimg.com/236x/ab/1f/7c/ab1f7c470601090e59f186bb3197ad4d.jpg" alt="">
+      
+      </div>
+      <div class="name">Pooja Hegde </div>
+    
+    </div>
+    <div class="story">
+      <div class="song">Chakkanaina Chikkanaina, Chukkalanti Koyila Antukunna Prema, Nippu Aradhu 
+      </div>
+    <div class="circle-1">
+      <img src="https://i.pinimg.com/originals/67/55/62/675562eb5d313ff9a3e22ae1c9b4d8a9.jpg" alt="">
+      </div>
+      <div class="name">Sai Pallavi </div>
+    
+    </div>
+    
+    </div>
+
+
+  <div class="chat">
+    <div class="msg1">Messages</div>
+    <div class="msg">Requests</div>
+  </div>
+   
+    
+  <div class="numbers">
+    
+      <div class="chatname"><pre>sreeleela_14
+<span>hello..  1m</span>
+      </pre></div>
+      
+      <div class="cameraicon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-camera" viewBox="0 0 16 16">
+  <path d="M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4z"/>
+  <path d="M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"/>
+</svg>
+
+</div>
+
+
+        <div class="circle-2">
+          <img src="https://images.filmibeat.com/img/popcorn/profile_photos/sree-leela-20231013174826-40142.jpg" alt="">
+        </div>
+        
+        <div class="cameraicon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-camera" viewBox="0 0 16 16">
+  <path d="M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4z"/>
+  <path d="M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"/>
+</svg>
+
+</div>
+
+  </div>
+  <div class="numbers">
+      <div class="chatname"><pre>anuskashettyoficial
+<span>hii..    2m</span>
+      </pre></div>
+        <div class="circle-2">
+          <img src="https://w0.peakpx.com/wallpaper/614/687/HD-wallpaper-anushka-shetty-dress-thumbnail.jpg" alt="">
+        </div>
+        <div class="cameraicon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-camera" viewBox="0 0 16 16">
+  <path d="M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4z"/>
+  <path d="M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"/>
+</svg>
+</div>
+  </div>
+  <div class="numbers">
+      <div class="chatname"><pre>hegdepooja
+<span>hello..  5m</span>
+      </pre></div>
+        <div class="circle-2">
+          <img src="https://i.pinimg.com/736x/5f/47/9a/5f479a4334c93004769d029bfd4a28b1.jpg" alt="">
+        </div>
+        <div class="cameraicon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-camera" viewBox="0 0 16 16">
+  <path d="M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4z"/>
+  <path d="M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"/>
+</svg>
+</div>
+
+  </div>
+  <div class="numbers">
+      <div class="chatname"><pre>kajalaggarwalofficial
+<span>how is it.  5m</span>
+      </pre></div>
+        <div class="circle-2">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNFitbKCyMNhi7Qa2LnZSLDkJmgAP-zV2wYA&s" alt="">
+        </div>
+        <div class="cameraicon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-camera" viewBox="0 0 16 16">
+  <path d="M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4z"/>
+  <path d="M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"/>
+</svg>
+</div>
+  </div>
+  <div class="numbers">
+      <div class="chatname"><pre>shrutzhaasan
+<span>whre  r u..  10m</span>
+      </pre></div>
+        <div class="circle-2">
+          <img src="https://i.pinimg.com/736x/1e/a8/a3/1ea8a314d5e49777d334e45e143d8e82.jpg" alt="">
+        </div>
+        <div class="cameraicon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-camera" viewBox="0 0 16 16">
+  <path d="M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4z"/>
+  <path d="M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"/>
+</svg>
+</div>
+  </div>
+  <div class="numbers">
+      <div class="chatname"><pre>keerthysureshofficial
+<span>hello..  12m</span>
+      </pre></div>
+        <div class="circle-2">
+          <img src="https://i.pinimg.com/736x/7c/40/05/7c40059b4d005ce3dcac379f95bc480a.jpg" alt="">
+        </div>
+        <div class="cameraicon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-camera" viewBox="0 0 16 16">
+  <path d="M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4z"/>
+  <path d="M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"/>
+</svg>
+</div>
+  </div>
+  <div class="numbers">
+      <div class="chatname"><pre>rakulpreet
+<span>see u leter.  50m</span>
+      </pre></div>
+        <div class="circle-2">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr54RbRdYc9LT7wIpMtGKj-3DZae-iu_2Qtw&s" alt="">
+        </div>
+        <div class="cameraicon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-camera" viewBox="0 0 16 16">
+  <path d="M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4z"/>
+  <path d="M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"/>
+</svg>
+</div>
+  </div>
+  <div class="numbers">
+      <div class="chatname"><pre>mrunalthakur
+<span>comimg    55m</span>
+      </pre></div>
+        <div class="circle-2">
+          <img src="https://i.pinimg.com/736x/7b/3e/64/7b3e644fb70e36bfb61b0fbc79d3f581.jpg" alt="">
+        </div>
+        <div class="cameraicon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-camera" viewBox="0 0 16 16">
+  <path d="M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4z"/>
+  <path d="M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"/>
+</svg>
+</div>
+  </div>
+        <div class="numbers">
+        <div class="chatname"><pre>anupamaparameswaran96
+<span>hii..where are you   59m</span>
+      </pre></div>
+        <div class="circle-2">
+          <img src="https://static.toiimg.com/thumb/121480704/121480704.jpg?height=746&width=420&resizemode=76&imgsize=2086763" alt="">
+       </div>
+       <div class="cameraicon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-camera" viewBox="0 0 16 16">
+  <path d="M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4z"/>
+  <path d="M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"/>
+</svg>
+</div>
+  </div>
+
+  <div class="numbers">
+        <div class="chatname"><pre>rashmika_mandanna
+<span>hello..     1h</span>
+      </pre></div>
+        <div class="circle-2">
+          <img src="https://wallpapers.com/images/thumbnail/simple-rashmika-mandanna-hd-4puqiryvvrd2rk71.webp" alt="">
+      </div>
+      <div class="cameraicon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-camera" viewBox="0 0 16 16">
+  <path d="M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4z"/>
+  <path d="M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"/>
+</svg>
+</div>
+      </div>
+        <div class="numbers">
+        <div class="chatname"><pre>samantharuthprabhuoffl
+<span>see this..    1h2m</span>
+      </pre></div>
+        <div class="circle-2">
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRbI6Mh4lO0cNbjQ37p8qRXG7Y72RiBeJWEg&s" alt="">
+       </div>
+       <div class="cameraicon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-camera" viewBox="0 0 16 16">
+  <path d="M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4z"/>
+  <path d="M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"/>
+</svg>
+</div>
+        </div>
+        <div class="numbers">
+        <div class="chatname"><pre>tamannaah_speaks_
+<span> how is it...   2h</span>
+      </pre></div>
+        <div class="circle-2">
+          <img src="https://i.pinimg.com/564x/86/47/3d/86473d3d6ed6c1840ee559a923ed2d1a.jpg" alt="">
+        </div>
+        <div class="cameraicon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-camera" viewBox="0 0 16 16">
+  <path d="M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4z"/>
+  <path d="M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"/>
+</svg>
+</div>
+      </div>
+      
+
+      <div class="numbers">
+        <div class="chatname"><pre>jawalkar 
+<span> hello..   1d</span>
+      </pre></div>
+        <div class="circle-2">
+          <img src="https://i.pinimg.com/736x/3a/5a/e4/3a5ae47d1d947cc1cc6e528e535b5f06.jpg" alt="">
+        </div>
+      </div>
+        </div>
+
+
+
+
+
+        
+</div>
+  </div>
+  </div>
+</body>
+</html>
